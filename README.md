@@ -6,7 +6,7 @@ It is a single file with no installation. The program is in Norwegian and Englis
 *På norsk: [LES MEG.md](LES%20MEG.md).*
 
 **Download:** [RJFile.exe](https://github.com/runej42-stack/rjfile/releases/latest/download/RJFile.exe) (latest release)
-**Website:** [r-j.no/spill.php](https://r-j.no/spill.php?sprak=en)
+**Website:** [r-j.no/programmer.php](https://r-j.no/programmer.php?sprak=en)
 
 RJFile was called **CadViser** up to version 72. Version 73 is the first one named RJFile.
 

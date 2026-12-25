@@ -6,7 +6,7 @@ Det er én fil, uten installasjon, og programmet finnes på norsk og engelsk. La
 *In English: [README.md](README.md).*
 
 **Last ned:** [RJFile.exe](https://github.com/runej42-stack/rjfile/releases/latest/download/RJFile.exe) (siste utgave)
-**Nettside:** [r-j.no/spill.php](https://r-j.no/spill.php)
+**Nettside:** [r-j.no/programmer.php](https://r-j.no/programmer.php)
 
 RJFile het **CadViser** til og med versjon 72. Versjon 73 er den første som heter RJFile.
 
